@@ -1,0 +1,28 @@
+# Copy to disc-to-jellyfin.conf and fill in what you want to change.
+# Blank values fall back to the built-in defaults (shown in comments).
+# Real values in the environment override this file.
+
+# Root of your media drive.                          (default: /srv/media)
+MEDIA_ROOT=
+# Jellyfin "Movies" library folder.                  (default: $MEDIA_ROOT/Movies)
+MOVIES_DIR=
+# Jellyfin "TV Shows" library folder.                (default: $MEDIA_ROOT/TV)
+TV_DIR=
+# Temporary rip workspace.                           (default: $MEDIA_ROOT/.ripping)
+RIPPING_DIR=
+# Where replaced originals are parked, never deleted. (default: $MEDIA_ROOT/.replaced)
+REPLACED_DIR=
+# Logs, status files and hash cache.                 (default: ~/.local/state/disc-to-jellyfin)
+STATE_DIR=
+LOG_DIR=
+# Path to makemkvcon.                                (default: first makemkvcon on PATH)
+MAKEMKV_BIN=
+# Directory holding ffmpeg and ffprobe.              (default: /usr/lib/jellyfin-ffmpeg)
+FFMPEG_DIR=
+# Jellyfin base URL.                                 (default: http://localhost:8096)
+JF_URL=
+# File holding JELLYFIN_API_KEY (see jellyfin.env.example). (default: ./jellyfin.env)
+JELLYFIN_ENV_FILE=
+# install-media.sh only: LAN to allow through ufw to port 8096, e.g. a /24 CIDR.
+# Leave blank to skip the firewall rule.
+LAN_CIDR=

@@ -1,0 +1,10 @@
+# local configuration and secrets
+disc-to-jellyfin.conf
+jellyfin.env
+*.env
+!*.env.example
+# logs and backups
+*.log
+logs/
+*.bak
+*.bak-*
